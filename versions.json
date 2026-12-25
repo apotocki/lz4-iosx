@@ -1,6 +1,13 @@
 {
   "branches": [
     {
+      "series": "1.12",
+      "title": "1.12.x upstream versions",
+      "versions": [
+        "1.12.0"
+      ]
+    },
+    {
       "series": "1.11",
       "title": "1.11.x upstream versions",
       "versions": [
